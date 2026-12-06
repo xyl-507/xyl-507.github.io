@@ -31,6 +31,7 @@ redirect_from:
 ---
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 one paper is accepted in TPAMI. SGLATrackV2 [[Paper]](https://ieeexplore.ieee.org/document/11812706) [[Code]](https://github.com/GXNU-ZhongLab/SGLATrack)
 - *2026.04*: &nbsp;🎉🎉 one paper is accepted in J. King Saud Univ. Comput. Inf. Sci. Ship-SAR [[Paper]](https://link.springer.com/article/10.1007/s44443-026-00713-7) [[Code]]()
 - *2026.02*: &nbsp;🎉🎉 one paper is accepted in CVPR2026. PNTrack [[Paper]]() [[Code]](https://github.com/Azong-HQU/PNTrack)
 - *2026.02*: &nbsp;🎉🎉 one paper is accepted in CVPR2026. LETrack [[Paper]]() [[Code]]()
@@ -63,6 +64,7 @@ redirect_from:
 
 # 📝 Publications 
 ## 2026
+- Learning Adaptive Two-Stream One-Stage Vision Transformers for Real-Time UAV Tracking, TPAMI 2026
 - Toward Low-Cost yet Effective Temporal Learning for UAV Tracking. IEEE International Conference on Computer Vision and Pattern Recognition, CVPR 2026
 - Boosting Self-Supervised Tracking with Contextual Prompts and Noise Learning. IEEE International Conference on Computer Vision and Pattern Recognition, CVPR 2026
 - Dual-branch Distilled Transformer for Efficient Asymmetric UAV Tracking. IEEE International Conference on Computer Vision and Pattern Recognition, CVPR 2026
